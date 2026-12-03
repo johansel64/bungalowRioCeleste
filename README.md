@@ -6,6 +6,10 @@ Bilingual static website for Bungalows Sol y Luna in Río Celeste, Bijagua, Cost
 
 Open `index.html` in a browser or serve the project folder with any static web server. The English version is available at `/en/`.
 
+## GitHub Pages
+
+This repository publishes from the `docs/` directory. That directory contains the deployed copy of the site and its images; keep it synchronized with the root site files when making future changes.
+
 ## Before publishing
 
 - Confirm the final public domain. Add absolute canonical and `hreflang` URLs, Open Graph image URLs, and a `sitemap.xml` using that domain; then add the sitemap URL to `robots.txt`.
